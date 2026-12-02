@@ -1,6 +1,5 @@
+<img width="220" height="218" alt="morgana-persona5" src="https://github.com/user-attachments/assets/623b4775-b055-4749-a5d2-19de6008a9e2" />
 
-
-<img width="736" height="414" alt="Wallpaper Dekstop BnW Persona 5 Royal" src="https://github.com/user-attachments/assets/f6d1f5f8-08d4-42b2-893b-d4bd050ecbfc" />
 
 
 ## 🌐 Socials:
