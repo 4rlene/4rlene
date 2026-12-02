@@ -3,9 +3,8 @@
   
   # 👋 Hi, I'm Dzulfikar Dava Fachreza
   
-  ### 💻 Full Stack Developer | UI/UX Enthusiast | Open Source Contributor
-  
-  *Building elegant solutions with clean code and beautiful interfaces*
+  ### 💻 Junior Developer 
+
 </div>
 
 ---
@@ -54,19 +53,10 @@ const dava = {
   <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=4rlene&theme=tokyonight&hide_border=true&include_all_commits=false&count_private=false&layout=compact" alt="Top Languages" />
 </div>
 
-## 🏆 GitHub Trophies:
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=4rlene&theme=tokyonight&no-frame=true&no-bg=false&margin-w=4" alt="GitHub Trophies" />
-</div>
 
-## ✍️ Random Dev Quote:
-<div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote" />
-</div>
 
 ## 💡 Featured Projects:
 *Coming soon... I'm working on some exciting projects!* 🚀
-
 
 
 ---
